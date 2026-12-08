@@ -1,3 +1,4 @@
+
 plugins {
     id 'com.android.application'
 }
@@ -17,9 +18,10 @@ android {
     signingConfigs {
         release {
             storeFile file(System.getenv("RELEASE_STORE_FILE"))
+            storeType "PKCS12"
             storePassword System.getenv("RELEASE_STORE_PASSWORD")
             keyAlias "royalshop"
-            keyPassword System.getenv("RELEASE_KEY_PASSWORD")
+            keyPassword System.getenv("RELEASE_STORE_PASSWORD")
         }
     }
 
@@ -30,3 +32,4 @@ android {
         }
     }
 }
+
