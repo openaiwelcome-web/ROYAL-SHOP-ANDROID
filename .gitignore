@@ -1,0 +1,12 @@
+
+# Private Android signing files
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Private Android signing files
+*.jks
+*.keystore
+*.p12
+*.pem
